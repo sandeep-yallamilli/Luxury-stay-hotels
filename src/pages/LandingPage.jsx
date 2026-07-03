@@ -404,7 +404,7 @@ export default function LandingPage() {
             <div className="about-image-modern">
               <div className="image-overlay-glow"></div>
               <img
-                src="src/images/about image.jpg"
+                src="/images/about image.jpg"
                 alt="Luxury hotel lobby"
                 loading="lazy"
               />
